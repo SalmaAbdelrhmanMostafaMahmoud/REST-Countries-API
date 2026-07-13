@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="countries app, rest countries, world countries, countries of the world, search countries, filter by region, dark mode countries app, geographic data, countries population, countries capitals, frontend mentor challenge">
+  <meta name="description" content="A responsive web application to explore information about world countries, search by name, filter by region, and toggle between light and dark modes.">
+  <meta property="og:type" content="website">
+<meta property="og:title" content="Rest Countries API with Color Theme Switching">
+<meta property="og:description" content="An interactive web application to explore comprehensive data about world countries, featuring live search, regional filtering, and light/dark mode.">
+<meta property="og:image" content="images/preview.jpg">
+<meta property="og:url" content="">
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:title" content="Rest Countries API with Color Theme Switching">
+<meta property="twitter:description" content="An interactive web application to explore comprehensive data about world countries, featuring live search, regional filtering, and light/dark mode.">
+<meta property="twitter:image" content="images/preview.jpg">
+<meta property="twitter:url" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon-32x32.png">
+    <title>REST Countries API with color theme switcher</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/index.js" defer></script>
+    <script src="js/details.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav id="navbar-container">
+        </nav>
+    </header>
+    <main>
+        <section class="search-filter">
+            <div class="search"  aria-labelledby="search-countries">
+            <img src="images/search-outline.svg" alt="">
+            <input type="search" id="search-countries" placeholder="Search for a country">
+            </div>
+            <div class="filter" aria-labelledby="filter-regions">
+<select name="regions" id="filter-regions">
+    <option value="" disabled aria-disabled="true" selected>Filter by region</option>
+     <option value="Africa">Africa</option>
+      <option value="Americas">America</option>
+       <option value="Asia">Asia</option>
+        <option value="Europe">Europe</option>
+         <option value="Oceania">Oceania</option>
+</select>
+            </div>
+        </section>
+        <section id="countries"></section>
+    </main>
+</body>
+</html>

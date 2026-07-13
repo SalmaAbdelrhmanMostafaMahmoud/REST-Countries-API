@@ -1,0 +1,130 @@
+#country-details-container {
+    display: grid;
+    grid-template-columns: repeat(2, 12fr);
+    justify-content: center;
+    align-items: center;
+}
+
+#country-details-container img {
+    width: 80%;
+    height: 100%;
+    margin-left: 4rem;
+    grid-column: span 4;
+
+}
+
+#country-details {
+    display: flex;
+    gap: 4rem;
+    grid-column: span 8;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 2rem;
+    font-weight: 800;
+    font-size: 1.8rem;
+}
+
+#country-details p {
+    margin-bottom: 1rem;
+}
+.back-btn{
+    margin-top: 2rem;
+  margin-left: 4rem;
+  margin-bottom: 2rem;
+}
+button{
+    display: flex;
+    gap: 1rem;
+    padding-inline: 2rem;
+    padding-block: 0.5rem;
+    font-weight: 500;
+    font-size: 1rem;
+    align-items: center;
+    justify-content: center;
+    border: none;
+      box-shadow: 0 0 0.5rem#e6e4e4 ;
+      background-color: #fff;
+      color: rgb(160, 160, 160);
+      cursor: pointer;
+}
+button img{
+    width: 1.8rem;
+    height: 1.8rem;
+    filter: invert(68%) sepia(0%) saturate(0%) hue-rotate(167deg) brightness(92%) contrast(85%);
+}
+button:hover img{
+    transform: translateX(-0.5rem);
+}
+.borders-wrapper,
+#border-countries{
+    display: flex;
+}
+.borders-wrapper{
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1.2rem;
+    margin-top: 2rem;
+}
+.borders-wrapper p{
+    margin-top: 0.7rem;
+    white-space: nowrap;
+}
+#border-countries{
+    flex-wrap: wrap;
+   gap: 0.8rem;
+}
+#border-countries button{
+  border: none;
+      box-shadow: 0 0 0.5rem#e6e4e4 ;
+      background-color: #fff;
+      color: rgb(160, 160, 160);
+      cursor: pointer;
+      font-size: 0.8rem;
+      transition: all 0.2s ease ;
+}
+#border-countries button:hover,
+button:hover
+ {
+  background-color: #eeeeee;
+}
+body.dark-theme #border-countries button,
+body.dark-theme button{
+    background-color: #2b3742;
+}
+body.dark-theme button img{
+filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%)
+}
+body.dark-theme button,
+body.dark-theme #border-countries button{
+    color: #fff;
+}
+@media(width<992px) {
+    p{
+        white-space: nowrap;
+    }
+    #country-details-container {
+        grid-template-columns: 1fr;
+    }
+
+    #country-details-container img {
+        margin-left: 0;
+        width: 100%;
+    }
+    #country-details{
+        display: block;
+    }
+    #country-details,
+    h2,
+    .borders-wrapper{
+         margin-left: 2rem;
+    }
+    .borders-wrapper{
+        display: block;
+    }
+    .borders-wrapper p{
+        margin-bottom: 1rem;
+    }
+    
+}
