@@ -10,16 +10,37 @@ displayCountries(dataContainer)
         console.error('display error',error)
     }
 }
-async function loadingNavBar(){
-const response= await fetch('navbar.html');
-const navBarHTML= await response.text()
-document.getElementById('navbar-container').innerHTML=navBarHTML;
-const darkMode=document.getElementById('toggle');
-darkMode.addEventListener('click',()=>{
-
-})
+async function loadingNavBar() {
+    const response = await fetch('navbar.html');
+    const navBarHTML = await response.text();
+    const navContainer = document.getElementById('navbar-container');
+    if (navContainer) {
+        navContainer.innerHTML = navBarHTML;
+        const darkMode = document.getElementById('toggle');
+        if (darkMode) {
+            darkMode.addEventListener('click', () => {
+            });
+        } else {
+            console.warn("toggle is not found");
+        }
+    }
 }
-loadingNavBar()
+loadingNavBar();
+document.addEventListener('click',(e)=>{
+if(e.target.closest('#toggle')
+){
+    document.body.classList.toggle('dark-theme')
+    if(document.body.classList.contains('dark-theme')){
+localStorage.setItem('theme' , 'dark')
+    }else{
+      localStorage.setItem('theme', 'light')
+    }
+}
+})
+   const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+        document.body.classList.add('dark-theme')
+    }
 function displayCountries(arr){
         countriesPage.innerHTML=``;
        arr.forEach(country=>{
@@ -37,18 +58,6 @@ function displayCountries(arr){
         </div>`;
        })
 }
-document.addEventListener('click',(e)=>{
-if(e.target.closest('#toggle')
-){
-    document.body.classList.toggle('dark-theme')
-    if(document.body.classList.contains('dark-theme')){
-localStorage.setItem('theme' , 'dark')
-    }else{
-      localStorage.setItem('theme', 'light')
-    }
-}
-})
-
 document.addEventListener('click', (e) => {
     const card = e.target.closest('.country-card');
     if (card) {
