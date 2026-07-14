@@ -23,6 +23,7 @@ nav {
     padding-top: 1rem;
     padding-bottom: 1.5rem;
     box-shadow: 0 0 0.5rem#e6e4e4;
+    cursor: pointer;
 }
 
 h1 {
@@ -71,6 +72,7 @@ body.dark-theme #toggle img{
 /* card of countries */
 .search-filter {
     width: 100%;
+    margin-top: 1rem;
     display: flex;
     justify-content: space-between;
 }
