@@ -37,10 +37,14 @@ localStorage.setItem('theme' , 'dark')
     }
 }
 })
-   const savedTheme = localStorage.getItem('theme');
+window.addEventListener('pageshow', () => {
+    const savedTheme = localStorage.getItem('theme');
     if (savedTheme === 'dark') {
-        document.body.classList.add('dark-theme')
+        document.body.classList.add('dark-theme');
+    } else {
+        document.body.classList.remove('dark-theme');
     }
+});
 function displayCountries(arr){
         countriesPage.innerHTML=``;
        arr.forEach(country=>{

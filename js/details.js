@@ -44,6 +44,14 @@ document.addEventListener('click', (e) => {
         }
     }
 })
+window.addEventListener('pageshow', () => {
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+        document.body.classList.add('dark-theme');
+    } else {
+        document.body.classList.remove('dark-theme');
+    }
+});
 function backBtn() {
     document.addEventListener('click', (e) => {
         if (e.target.closest('#back-btn')) {
@@ -93,10 +101,6 @@ function init() {
     const countryName = urlParams.get('name');
     if (countryName) {
         fetchDetails(countryName)
-    }
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme === 'dark') {
-        document.body.classList.add('dark-theme')
     }
     backBtn()
 }
