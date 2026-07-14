@@ -27,4 +27,4 @@ Color mode selections are immediately baked into local storage. When pages reloa
 
 ## Live Demo
 
-*Deployed and hosted via Vercel:* []
+*Deployed and hosted via Vercel:* https://salmaabdelrhmanmostafamahmoud.github.io/REST-Countries-API/
